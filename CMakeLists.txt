@@ -1,0 +1,16 @@
+cmake_minimum_required(VERSION 3.31)
+project(untitled2)
+
+set(CMAKE_CXX_STANDARD 20)
+
+add_executable(untitled2 main.cpp
+        prob1.cpp
+        prob2.cpp
+        prob3.cpp
+        prob4.cpp
+        prob5.cpp
+        prob7.cpp
+        prob6.cpp
+        prob9.cpp
+        prob10.cpp
+        prob8.cpp)
